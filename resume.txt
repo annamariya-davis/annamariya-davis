@@ -1,0 +1,33 @@
+ANNA MARIYA
+Aspiring Cybersecurity Professional
+Thrissur, Kerala, India
+
+PROFILE
+Computer Science Engineering student interested in Cybersecurity, Ethical Hacking,
+Penetration Testing, Network Security, and Active Directory Security. Building
+practical knowledge through authorized labs, technical projects, and continuous learning.
+
+EDUCATION
+B.Tech Computer Science Engineering
+APJ Abdul Kalam Technological University | Expected 2026
+
+CERTIFICATION
+NPTEL — Operating Systems
+
+CYBERSECURITY AREAS
+Penetration Testing | Vulnerability Assessment | Network Security
+Active Directory | SOC Fundamentals | Linux Administration
+Web Application Security
+
+TOOLS
+Nmap | Burp Suite | Metasploit | Wireshark | WPScan | Splunk
+BloodHound | Impacket
+
+PROJECTS
+Active Directory Security Assessment
+Women Safety Application
+Cryptocurrency Price Prediction
+College Leave Management Application
+
+CONTACT
+Add your professional email, GitHub, and LinkedIn URLs before sharing this resume.
